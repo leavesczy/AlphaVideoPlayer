@@ -1,17 +1,18 @@
 [versions]
-android-min-sdk = "23"
+android-min-sdk = "24"
 android-target-sdk = "37"
 android-compile-sdk = "37"
+android-compile-sdk-minor = "2"
 android-build-tools = "37.0.0"
 
-android-plugin = "9.4.1"
-kotlin-plugin = "2.4.21"
+android-plugin = "9.5.3"
+kotlin-plugin = "2.5.0"
 maven-publish-plugin = "0.37.0"
 
 androidx-activity = "1.13.0"
 androidx-media3 = "1.11.1"
 
-androidx-compose-bom = "2026.09.00"
+androidx-compose-bom = "2026.12.00"
 
 leavesczy-alphavideoplayer = "0.0.2"
 

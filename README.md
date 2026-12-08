@@ -1,6 +1,7 @@
 # AlphaVideoPlayer
 
-本项目用于在 Android 系统上播放带透明通道的视频，素材是左右或上下对半拼好的画面：一半是 RGB，一半是灰度 Alpha
+本项目用于在 Android 系统上播放带透明通道的视频，素材是左右或上下对半拼好的画面：一半是 RGB，一半是灰度
+Alpha
 
 ## 接入依赖
 
@@ -119,5 +120,3 @@ fun AlphaVideoOverlay(modifier: Modifier = Modifier) {
 ### 调试
 
 `AlphaVideoLog.enabled = true` 后，logcat tag 为 `AlphaVideoPlayer`。默认关闭
-
-![](https://github.com/user-attachments/assets/5dc1d426-f73b-4dad-b919-8b934f721bae)
