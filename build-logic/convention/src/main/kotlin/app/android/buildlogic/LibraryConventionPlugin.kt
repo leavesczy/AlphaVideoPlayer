@@ -1,11 +1,13 @@
+package app.android.buildlogic
+
+import app.android.buildlogic.config.configureAndroidProject
 import com.android.build.api.dsl.LibraryExtension
-import github.leavesczy.alphavideoplayer.configureAndroidProject
 import org.gradle.api.Plugin
 import org.gradle.api.Project
 import org.gradle.kotlin.dsl.apply
 import org.gradle.kotlin.dsl.getByType
 
-class AndroidLibraryConventionPlugin : Plugin<Project> {
+class LibraryConventionPlugin : Plugin<Project> {
 
     override fun apply(target: Project) {
         with(receiver = target) {

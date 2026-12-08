@@ -1,4 +1,4 @@
-package github.leavesczy.alphavideoplayer
+package app.android.buildlogic.config
 
 import org.gradle.api.Project
 import org.gradle.api.artifacts.VersionCatalog
@@ -10,6 +10,9 @@ internal val Project.libs: VersionCatalog
 
 internal fun Project.androidCompileSdkVersion(): Int =
     libs.findVersion("android-compile-sdk").get().requiredVersion.toInt()
+
+internal fun Project.androidCompileSdkMinorVersion(): Int =
+    libs.findVersion("android-compile-sdk-minor").get().requiredVersion.toInt()
 
 internal fun Project.androidTargetSdkVersion(): Int =
     libs.findVersion("android-target-sdk").get().requiredVersion.toInt()

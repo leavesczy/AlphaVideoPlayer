@@ -4,7 +4,7 @@ plugins {
     `kotlin-dsl`
 }
 
-group = "github.leavesczy.alphavideoplayer.buildlogic"
+group = "app.android.buildlogic"
 
 java {
     sourceCompatibility = JavaVersion.VERSION_21
@@ -17,25 +17,32 @@ kotlin {
     }
 }
 
+tasks {
+    validatePlugins {
+        enableStricterValidation = true
+        failOnWarning = true
+    }
+}
+
 dependencies {
-    compileOnly(libs.android.gradle)
-    compileOnly(libs.kotlin.gradle)
-    compileOnly(libs.maven.publish.gradle)
+    implementation(libs.android.gradle)
+    implementation(libs.kotlin.gradle)
+    implementation(libs.maven.publish.gradle)
 }
 
 gradlePlugin {
     plugins {
         register("androidApplication") {
             id = libs.plugins.app.android.application.get().pluginId
-            implementationClass = "AndroidApplicationConventionPlugin"
+            implementationClass = "app.android.buildlogic.ApplicationConventionPlugin"
         }
         register("androidLibrary") {
             id = libs.plugins.app.android.library.get().pluginId
-            implementationClass = "AndroidLibraryConventionPlugin"
+            implementationClass = "app.android.buildlogic.LibraryConventionPlugin"
         }
         register("androidPublish") {
             id = libs.plugins.app.android.publish.get().pluginId
-            implementationClass = "AndroidPublishConventionPlugin"
+            implementationClass = "app.android.buildlogic.PublishConventionPlugin"
         }
     }
 }

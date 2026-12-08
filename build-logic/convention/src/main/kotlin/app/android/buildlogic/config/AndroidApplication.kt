@@ -1,4 +1,4 @@
-package github.leavesczy.alphavideoplayer
+package app.android.buildlogic.config
 
 import com.android.build.api.dsl.ApplicationExtension
 import org.gradle.api.Project
@@ -24,7 +24,7 @@ internal fun Project.configureAndroidApplication(applicationExtension: Applicati
         }
         signingConfigs {
             create("release") {
-                storeFile = File(rootDir, "key.jks")
+                storeFile = File(rootDir, "keystore/keystore.jks")
                 keyAlias = "leavesczy"
                 keyPassword = "123456"
                 storePassword = "123456"

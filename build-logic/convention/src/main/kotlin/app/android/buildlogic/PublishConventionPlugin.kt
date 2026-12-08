@@ -1,12 +1,14 @@
+package app.android.buildlogic
+
+import app.android.buildlogic.config.alphaVideoPlayerVersion
 import com.vanniktech.maven.publish.AndroidSingleVariantLibrary
 import com.vanniktech.maven.publish.MavenPublishBaseExtension
-import github.leavesczy.alphavideoplayer.alphaVideoPlayerVersion
 import org.gradle.api.Plugin
 import org.gradle.api.Project
 import org.gradle.kotlin.dsl.apply
 import org.gradle.kotlin.dsl.configure
 
-class AndroidPublishConventionPlugin : Plugin<Project> {
+class PublishConventionPlugin : Plugin<Project> {
 
     override fun apply(target: Project) {
         with(receiver = target) {
